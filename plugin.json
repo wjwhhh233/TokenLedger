@@ -1,0 +1,11 @@
+{
+  "name": "agy-tokens",
+  "displayName": "TokenLedger (Antigravity Token 统计)",
+  "version": "1.1.0",
+  "description": "按账号精确统计本机 Antigravity Token 用量、等效 Neon 额度消耗与参考费用（默认仅看当前账号、自动去重 Fork、Carbon 4x / Neon 1x / Hydrogen 0.5x、默认对标每周 8–10 亿等效 Neon 额度，支持多账号对比）。",
+  "suggestedPrompts": [
+    "查一下本账号近 7 天的 Antigravity 等效 Neon 用量和剩余周额度",
+    "按账号统计近 7 天各自的 Antigravity Token 使用情况",
+    "看下今天本账号用了多少 Token"
+  ]
+}
